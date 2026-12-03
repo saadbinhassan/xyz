@@ -1,0 +1,7 @@
+SLAO PRODUCT IMAGES GUIDE
+=========================
+1. Apni suit/product photos is 'images/' folder mein copy karein (jaise: suit1-black.jpg, suit1-maroon.jpg).
+2. Root folder wali 'store.js' file open karein aur 'SLAO_PRODUCTS' array mein image links ki jagah apni image file ka path likhein:
+   - image: "images/suit1-black.jpg"
+   - colorImages: { "Black": "images/suit1-black.jpg", "Maroon": "images/suit1-maroon.jpg" }
+3. Browser mein page Hard Refresh (Ctrl + Shift + R) karein.

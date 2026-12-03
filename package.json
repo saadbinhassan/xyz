@@ -1,0 +1,15 @@
+{
+  "name": "slao-store-backend",
+  "version": "33.0.0",
+  "description": "SLAO Store Backend, Fixed WhatsApp Customer Slip Generation & Top-Level Fields (name, phone, city, address) + Admin Database API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.7"
+  }
+}
